@@ -15,7 +15,7 @@
 
 The Senzing® SDK is an embedded library, not a service. Your application loads it and calls it inside its own process, so no data flows to Senzing, Inc. It comes preconfigured for people and organizations, so you can start loading and resolving entities without configuration, training or tuning.
 
-SDKs for C#, Java and Python, with quickstarts for Linux, macOS, Windows, Docker, AWS and Azure.
+SDKs for C#, Java and Python, with quickstart guides for Linux, macOS, Windows, Docker, AWS and Azure.
 
 ## Start here
 
