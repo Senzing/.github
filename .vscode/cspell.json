@@ -12,6 +12,7 @@
     "Senzing"
   ],
   "ignorePaths": [
-    ".git/**"
+    ".git/**",
+    "profile/assets/**"
   ]
 }
