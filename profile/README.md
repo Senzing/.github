@@ -1,9 +1,9 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/banner-dark.svg"><img src="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/banner-light.svg" alt="Senzing: see who is who across your data" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/banner-dark.svg?v=2"><img src="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/banner-light.svg?v=2" alt="Senzing: see who is who across your data" width="100%"></picture>
 </p>
 
 <p align="center">
-  <a href="https://senzing.com/docs/quickstart/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/btn-get-started-dark.svg"><img src="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/btn-get-started-light.svg" alt="Get started" height="44"></picture></a>
+  <a href="https://senzing.com/docs/quickstart/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/btn-get-started-dark.svg?v=2"><img src="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/btn-get-started-light.svg?v=2" alt="Quickstart guides" height="44"></picture></a>
   <a href="https://senzing.com/docs/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/btn-docs-dark.svg"><img src="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/btn-docs-light.svg" alt="Documentation" height="44"></picture></a>
   <a href="https://senzing.com/releases/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/btn-releases-dark.svg"><img src="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/btn-releases-light.svg" alt="Release notes" height="44"></picture></a>
   <a href="https://senzing.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/btn-website-dark.svg"><img src="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/btn-website-light.svg" alt="senzing.com" height="44"></picture></a>
@@ -19,11 +19,12 @@ SDKs for C#, Java and Python, with quickstart guides for Linux, macOS, Windows, 
 
 ## Start here
 
-<p align="center">
-  <a href="https://github.com/senzing/mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/card-mcp-dark.svg"><img src="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/card-mcp-light.svg" alt="Senzing MCP server" width="49%"></picture></a> <a href="https://github.com/senzing/senzing-claude-plugins"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/card-claude-plugins-dark.svg"><img src="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/card-claude-plugins-light.svg" alt="Claude plugins" width="49%"></picture></a>
-  <a href="https://github.com/senzing/code-snippets-v4"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/card-code-snippets-dark.svg"><img src="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/card-code-snippets-light.svg" alt="Code snippets" width="49%"></picture></a> <a href="https://github.com/senzing/senzing-mcp-skill"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/card-mcp-skill-dark.svg"><img src="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/card-mcp-skill-light.svg" alt="Senzing MCP skill" width="49%"></picture></a>
-  <a href="https://github.com/senzing/sz-snowflake"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/card-snowflake-dark.svg"><img src="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/card-snowflake-light.svg" alt="Snowflake native app" width="49%"></picture></a> <a href="https://github.com/senzing/sz-databricks"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/card-databricks-dark.svg"><img src="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/card-databricks-light.svg" alt="Databricks" width="49%"></picture></a>
-</p>
+- **[Code snippets](https://github.com/senzing/code-snippets-v4)**: task based code examples for the Senzing SDK v4.
+- **[Snowflake native app](https://github.com/senzing/sz-snowflake)**: Senzing entity resolution as a Snowflake Native App. Public preview.
+- **[Databricks](https://github.com/senzing/sz-databricks)**: Senzing entity resolution on Databricks. Public preview.
+- **[Senzing MCP server](https://github.com/senzing/mcp)**: entity resolution for AI assistants and agents, with data mapping, SDK code, docs search and troubleshooting.
+- **[Senzing MCP skill](https://github.com/senzing/senzing-mcp-skill)**: an agent skill for data mapping, SDK code generation, docs search and error troubleshooting.
+- **[Claude plugins](https://github.com/senzing/senzing-claude-plugins)**: point Claude at your data and get entity resolution results today.
 
 ## Get help
 
