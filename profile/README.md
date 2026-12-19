@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/senzing/mcp#install"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/btn-mcp-dark.svg"><img src="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/btn-mcp-light.svg" alt="Add the Senzing MCP server" height="44"></picture></a>
+  <a href="https://github.com/senzing/mcp#install"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/btn-ai-expert-dark.svg"><img src="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/btn-ai-expert-light.svg" alt="Make your AI a Senzing expert" height="44"></picture></a>
   <a href="https://senzing.com/docs/quickstart/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/btn-quickstart-dark.svg"><img src="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/btn-quickstart-light.svg" alt="Quickstart guides" height="44"></picture></a>
   <a href="https://senzing.com/docs/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/btn-docs-dark.svg"><img src="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/btn-docs-light.svg" alt="Documentation" height="44"></picture></a>
   <a href="https://senzing.com/releases/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/btn-releases-dark.svg"><img src="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/btn-releases-light.svg" alt="Release notes" height="44"></picture></a>
@@ -11,11 +11,13 @@
 
 <img src="https://raw.githubusercontent.com/senzing/.github/main/profile/assets/ember-rule.svg" alt="" width="100%" height="4">
 
-## Put everything here in your AI assistant
+## Your AI assistant, grounded in everything here
 
-Add the Senzing® MCP server to any LLM and your assistant can draw on the code and READMEs in the Senzing repositories on GitHub and the Senzing documentation, then act on them: map your data, write Senzing SDK code, answer questions and troubleshoot errors. Every answer is grounded in that material rather than model training data, and the hosted server is free to use.
+The Senzing® MCP server gives any LLM working knowledge of the code and READMEs in the Senzing repositories and the Senzing documentation. Your assistant can then map your data, write Senzing SDK code, answer questions and troubleshoot errors, grounded in that material rather than model training data.
 
-**Endpoint:** `https://mcp.senzing.com/mcp` (Streamable HTTP, no authentication). Add it in one click from the [Claude Connectors Directory](https://claude.ai/directory/senzing), or follow the [install guide](https://github.com/senzing/mcp#install) for any other client.
+It is not a hosted entity resolution service. Your records never go to the server: it guides your assistant, and entity resolution runs with the Senzing SDK in your own environment.
+
+**Endpoint:** `https://mcp.senzing.com/mcp` (free, Streamable HTTP, no authentication). Add it in one click from the [Claude Connectors Directory](https://claude.ai/directory/senzing), or follow the [install guide](https://github.com/senzing/mcp#install) for any other client.
 
 - **[Senzing MCP server](https://github.com/senzing/mcp)**: install steps for Claude, ChatGPT, Codex, Microsoft Copilot, VS Code, Cursor and any other MCP client.
 - **[Senzing MCP skill](https://github.com/senzing/senzing-mcp-skill)**: an agent skill for data mapping, SDK code generation, docs search and error troubleshooting.
@@ -27,7 +29,7 @@ The Senzing SDK is an embedded library, not a service. Your application loads it
 
 - **[Code snippets](https://github.com/senzing/code-snippets-v4)**: task based code examples for the Senzing SDK v4.
 - **[Snowflake native app](https://github.com/senzing/sz-snowflake)**: Senzing entity resolution as a Snowflake Native App. Public preview.
-- **[Databricks](https://github.com/senzing/sz-databricks)**: Senzing entity resolution on Databricks. Public preview.
+- **[Databricks app](https://github.com/senzing/sz-databricks)**: Senzing entity resolution as a Databricks App. Public preview.
 
 ## Get help
 
