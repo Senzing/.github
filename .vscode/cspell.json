@@ -9,7 +9,8 @@
     "gerble",
     "ICLA",
     "kernelsam",
-    "Senzing"
+    "Senzing",
+    "Streamable"
   ],
   "ignorePaths": [
     ".git/**",
